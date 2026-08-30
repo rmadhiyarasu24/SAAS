@@ -1,0 +1,6 @@
+{
+  "name": "SAAS — AI Sales Assistant",
+  "description": "Universal AI Sales Assistant frontend that turns customer conversations across voice, email, and text into insights, priority leads, and next best actions with human handoff.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
